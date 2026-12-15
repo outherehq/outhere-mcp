@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "outhere": {
+      "type": "http",
+      "url": "https://connect.outhere.com/mcp"
+    }
+  }
+}
