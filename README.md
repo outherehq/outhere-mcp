@@ -20,8 +20,9 @@ There is nothing to install. Add the address, sign in, and ask.
 | Codex | `codex mcp add outhere --url https://connect.outhere.com/mcp`, then `codex mcp login outhere` |
 | Gemini | On a computer at [gemini.google.com](https://gemini.google.com): Settings → Connected Apps → Add a custom app, then paste the address (US personal accounts, English, 18+) |
 | Grok | [grok.com/connectors](https://grok.com/connectors), New Connector, Custom, then paste the address |
+| Muse | Ask Muse to create a custom connector for Outhere with the address |
 
-For Muse and any other assistant, see [outhere.com/mcp](https://www.outhere.com/mcp). Only ever connect to `connect.outhere.com`.
+For any other assistant, see [plan.outhere.com/start](https://plan.outhere.com/start#connect) or [outhere.com/mcp](https://www.outhere.com/mcp). Only ever connect to `connect.outhere.com`.
 
 ## What to ask
 
