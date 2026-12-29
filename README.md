@@ -14,11 +14,11 @@ There is nothing to install. Add the address, sign in, and ask.
 
 | Assistant | How |
 |---|---|
-| Claude | [Open the connector form](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Outhere&connectorUrl=https%3A%2F%2Fconnect.outhere.com%2Fmcp), check it says connect.outhere.com, select Continue, then Add, then sign in |
+| Claude | [Open the connector form](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Outhere&connectorUrl=https%3A%2F%2Fconnect.outhere.com%2Fmcp), check it says connect.outhere.com, select Continue → Confirm and add → Connect, then sign in if needed and approve |
 | Claude Code | `claude mcp add --transport http outhere https://connect.outhere.com/mcp` |
-| ChatGPT | On [chatgpt.com/plugins](https://chatgpt.com/plugins) (web only): +, Add custom MCP server, paste the address, choose OAuth, then sign in |
+| ChatGPT | On [chatgpt.com/plugins](https://chatgpt.com/plugins) (web only): Add → Add custom MCP server, paste the address, choose OAuth, then sign in and approve (Business, Enterprise and Edu plans) |
 | Codex | `codex mcp add outhere --url https://connect.outhere.com/mcp`, then `codex mcp login outhere` |
-| Gemini | Settings, Connected Apps, Add a custom app, then paste the address |
+| Gemini | On a computer at [gemini.google.com](https://gemini.google.com): Settings → Connected Apps → Add a custom app, then paste the address (US personal accounts, English, 18+) |
 | Grok | [grok.com/connectors](https://grok.com/connectors), New Connector, Custom, then paste the address |
 
 For Muse and any other assistant, see [outhere.com/mcp](https://www.outhere.com/mcp). Only ever connect to `connect.outhere.com`.
